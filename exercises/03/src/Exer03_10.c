@@ -24,4 +24,6 @@ int main(void)
     // 結果
     printf("****************\n");
     printf("%sさんは%d歳、身長%.1fcm、体重%.1fkgですね\n",name,age,height,weight);
+
+    return 0;
 }
