@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <math.h>
 int main(void)
 {
     char name[21];
@@ -22,11 +23,11 @@ int main(void)
     scanf("%f",&weight);
 
     // 結果を出力
-    printf("%sさんは%d歳、身長%.1fcm、体重%.1fkgですね",name,age,height,weight);
+    printf("%sさんは%d歳、身長%.1fcm、体重%.1fkgですね\n",name,age,height,weight);
 
     // BMIを計算し出力
-    bmi = weight * 10000 / (height * height);
-    printf("%sさんの肥満度指数は %.1f です", name, bmi);
+    bmi = weight * 10000 / pow(height,2);
+    printf("%sさんの肥満度指数は %.1f です\n", name, bmi);
 
     return 0;
 }
